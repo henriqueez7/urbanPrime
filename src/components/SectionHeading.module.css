@@ -1,0 +1,15 @@
+.heading {
+  @apply max-w-3xl;
+}
+
+.center {
+  @apply mx-auto text-center;
+}
+
+.title {
+  @apply mt-4 font-display text-4xl font-semibold leading-tight text-ivory sm:text-5xl lg:text-6xl;
+}
+
+.text {
+  @apply mt-5 text-base leading-8 text-smoke sm:text-lg;
+}

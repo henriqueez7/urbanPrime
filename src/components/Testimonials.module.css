@@ -1,0 +1,31 @@
+.section {
+  @apply bg-night py-24 sm:py-32;
+}
+
+.testimonialGrid {
+  @apply mt-16 grid gap-5 lg:grid-cols-3;
+}
+
+.card {
+  @apply border border-white/10 bg-obsidian p-7;
+}
+
+.icon {
+  @apply text-champagne;
+}
+
+.quote {
+  @apply mt-8 text-lg leading-8 text-ivory/[0.82];
+}
+
+.divider {
+  @apply mt-10 h-px bg-gold-line;
+}
+
+.name {
+  @apply mt-6 font-display text-2xl font-semibold text-ivory;
+}
+
+.role {
+  @apply mt-1 text-sm uppercase tracking-[0.18em] text-smoke;
+}

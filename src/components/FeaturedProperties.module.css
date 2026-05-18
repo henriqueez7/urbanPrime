@@ -1,0 +1,63 @@
+.section {
+  @apply bg-obsidian py-24 sm:py-32;
+}
+
+.intro {
+  @apply flex flex-col justify-between gap-8 lg:flex-row lg:items-end;
+}
+
+.privateList {
+  @apply w-fit;
+}
+
+.propertyGrid {
+  @apply mt-16 grid gap-6 lg:grid-cols-3;
+}
+
+.card {
+  @apply overflow-hidden border border-white/10 bg-night;
+}
+
+.imageWrap {
+  @apply relative aspect-[4/5] overflow-hidden;
+}
+
+.image {
+  @apply h-full w-full object-cover transition duration-700;
+}
+
+.card:hover .image {
+  @apply scale-105;
+}
+
+.imageOverlay {
+  @apply absolute inset-0 bg-gradient-to-t from-night via-night/10 to-transparent;
+}
+
+.detailsButton {
+  @apply absolute right-5 top-5 flex h-11 w-11 items-center justify-center border border-white/20 bg-night/45 text-ivory backdrop-blur transition hover:border-champagne hover:text-champagne;
+}
+
+.body {
+  @apply p-6;
+}
+
+.location {
+  @apply flex items-center gap-2 text-sm text-smoke;
+}
+
+.locationIcon {
+  @apply text-champagne;
+}
+
+.title {
+  @apply mt-4 font-display text-3xl font-semibold text-ivory;
+}
+
+.specs {
+  @apply mt-3 text-sm uppercase tracking-[0.18em] text-smoke;
+}
+
+.price {
+  @apply mt-6 font-display text-3xl font-semibold text-champagne;
+}

@@ -1,0 +1,55 @@
+.section {
+  @apply bg-obsidian py-24 sm:py-32;
+}
+
+.aboutGrid {
+  @apply grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-center;
+}
+
+.imageColumn {
+  @apply relative;
+}
+
+.image {
+  @apply aspect-[4/5] w-full object-cover;
+}
+
+.badge {
+  @apply absolute -bottom-8 -right-4 hidden border border-champagne/40 bg-night p-8 shadow-glow sm:block;
+}
+
+.badgeValue {
+  @apply font-display text-5xl font-semibold text-champagne;
+}
+
+.badgeLabel {
+  @apply mt-1 text-xs uppercase tracking-[0.24em] text-smoke;
+}
+
+.checks {
+  @apply mt-9 space-y-4;
+}
+
+.check {
+  @apply flex items-center gap-3 text-sm font-medium text-ivory/[0.86];
+}
+
+.checkIcon {
+  @apply text-champagne;
+}
+
+.metrics {
+  @apply mt-12 grid gap-4 sm:grid-cols-3;
+}
+
+.metric {
+  @apply border border-white/10 p-5;
+}
+
+.metricValue {
+  @apply font-display text-3xl font-semibold text-champagne;
+}
+
+.metricLabel {
+  @apply mt-2 text-xs uppercase tracking-[0.18em] text-smoke;
+}

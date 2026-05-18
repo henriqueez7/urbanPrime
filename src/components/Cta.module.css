@@ -1,0 +1,32 @@
+.section {
+  @apply bg-obsidian py-24 sm:py-32;
+}
+
+.panel {
+  @apply relative overflow-hidden border border-champagne/30 bg-night px-6 py-16 text-center shadow-glow sm:px-10 lg:px-24;
+}
+
+.media {
+  @apply absolute inset-0 bg-cover bg-center opacity-20;
+  background-image: url('https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1800&q=85');
+}
+
+.overlay {
+  @apply absolute inset-0 bg-gradient-to-r from-night via-night/[0.88] to-night;
+}
+
+.content {
+  @apply relative mx-auto max-w-3xl;
+}
+
+.title {
+  @apply mt-5 font-display text-4xl font-semibold leading-tight text-ivory sm:text-6xl;
+}
+
+.text {
+  @apply mt-6 text-base leading-8 text-smoke sm:text-lg;
+}
+
+.button {
+  @apply mt-10;
+}

@@ -1,0 +1,15 @@
+.sectionShell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.28em] text-champagne;
+}
+
+.premiumButton {
+  @apply inline-flex items-center justify-center gap-2 border border-champagne/70 bg-champagne px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-night transition duration-300 hover:-translate-y-0.5 hover:bg-ivory hover:shadow-glow focus:outline-none focus:ring-2 focus:ring-champagne focus:ring-offset-2 focus:ring-offset-night;
+}
+
+.ghostButton {
+  @apply inline-flex items-center justify-center gap-2 border border-ivory/20 px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-ivory transition duration-300 hover:-translate-y-0.5 hover:border-champagne hover:text-champagne focus:outline-none focus:ring-2 focus:ring-champagne focus:ring-offset-2 focus:ring-offset-night;
+}

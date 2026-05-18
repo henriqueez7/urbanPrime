@@ -1,0 +1,23 @@
+.section {
+  @apply bg-night bg-dark-radial py-24 sm:py-32;
+}
+
+.differentialGrid {
+  @apply mt-16 grid gap-px overflow-hidden border border-white/10 bg-white/10 md:grid-cols-2 lg:grid-cols-4;
+}
+
+.card {
+  @apply bg-night p-7 transition duration-300 hover:bg-graphite;
+}
+
+.iconBox {
+  @apply flex h-12 w-12 items-center justify-center border border-champagne/40 text-champagne;
+}
+
+.title {
+  @apply mt-8 font-display text-2xl font-semibold text-ivory;
+}
+
+.text {
+  @apply mt-4 text-sm leading-7 text-smoke;
+}

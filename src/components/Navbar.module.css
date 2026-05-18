@@ -1,0 +1,63 @@
+.header {
+  @apply fixed inset-x-0 top-0 z-50 transition duration-500;
+}
+
+.scrolled {
+  @apply border-b bg-night/[0.86] shadow-2xl shadow-black/25 backdrop-blur-xl;
+}
+
+.nav {
+  @apply flex h-20 items-center justify-between;
+}
+
+.brand {
+  @apply flex items-center gap-3;
+}
+
+.brandMark {
+  @apply flex h-10 w-10 items-center justify-center border border-champagne/70 font-display text-xl font-bold text-champagne transition;
+}
+
+.brand:hover .brandMark {
+  @apply bg-champagne text-night;
+}
+
+.brandName {
+  @apply block font-display text-xl font-semibold leading-none tracking-wide text-ivory;
+}
+
+.brandSuffix {
+  @apply mt-1 block text-[0.62rem] font-semibold uppercase tracking-[0.3em] text-champagne;
+}
+
+.desktopLinks {
+  @apply hidden items-center gap-9 lg:flex;
+}
+
+.navLink {
+  @apply text-sm font-medium uppercase tracking-[0.18em] text-ivory/[0.78] transition hover:text-champagne;
+}
+
+.desktopCta {
+  @apply hidden lg:inline-flex;
+}
+
+.mobileToggle {
+  @apply flex h-11 w-11 items-center justify-center border border-ivory/15 text-ivory transition hover:border-champagne hover:text-champagne lg:hidden;
+}
+
+.mobilePanel {
+  @apply border-t bg-night/[0.96] backdrop-blur-xl lg:hidden;
+}
+
+.mobileInner {
+  @apply flex flex-col gap-2 py-5;
+}
+
+.mobileLink {
+  @apply border-b border-white/5 py-4 text-sm font-semibold uppercase tracking-[0.22em] text-ivory/[0.82];
+}
+
+.mobileCta {
+  @apply mt-4;
+}

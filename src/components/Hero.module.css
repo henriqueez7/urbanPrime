@@ -1,0 +1,67 @@
+.hero {
+  @apply relative min-h-screen overflow-hidden bg-night pt-20;
+}
+
+.imageWrap {
+  @apply absolute inset-0;
+}
+
+.image {
+  @apply h-full w-full scale-110 object-cover;
+}
+
+.overlaySide {
+  @apply absolute inset-0 bg-gradient-to-r from-night via-night/[0.72] to-night/20;
+}
+
+.overlayBottom {
+  @apply absolute inset-0 bg-gradient-to-t from-night via-night/[0.32] to-transparent;
+}
+
+.goldLine {
+  @apply absolute inset-x-0 bottom-0 h-px bg-gold-line;
+}
+
+.content {
+  @apply relative z-10 flex min-h-[calc(100vh-5rem)] items-center py-16;
+}
+
+.copy {
+  @apply max-w-4xl;
+}
+
+.title {
+  @apply mt-6 max-w-5xl font-display text-5xl font-semibold leading-[0.96] text-ivory sm:text-7xl lg:text-8xl;
+}
+
+.text {
+  @apply mt-7 max-w-2xl text-base leading-8 text-ivory/[0.76] sm:text-lg;
+}
+
+.actions {
+  @apply mt-10 flex flex-col gap-4 sm:flex-row;
+}
+
+.statsShell {
+  @apply relative z-10 -mt-28 hidden pb-8 lg:block;
+}
+
+.statsGrid {
+  @apply grid grid-cols-4 border border-white/10 bg-night/[0.62] backdrop-blur-xl;
+}
+
+.stat {
+  @apply border-r border-white/10 p-6 last:border-r-0;
+}
+
+.statIcon {
+  @apply text-champagne;
+}
+
+.statValue {
+  @apply mt-4 font-display text-3xl font-semibold text-ivory;
+}
+
+.statLabel {
+  @apply mt-1 text-sm uppercase tracking-[0.18em] text-smoke;
+}
